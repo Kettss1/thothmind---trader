@@ -1,0 +1,34 @@
+Date: 2025-12-01
+Can reach $1M: YES
+Maximum balance: $1648446.62
+Configuration: 20x leverage, ±1% TP/SL
+
+Trade sequence (28 trades):
+  00:00 - 00:04 | BTCUSDT SHORT | Entry: $90376.80 | TP: $89473.03 | Balance: $10000.00 -> $12000.00
+  00:04 - 00:10 | BTCUSDT SHORT | Entry: $89771.40 | TP: $88873.69 | Balance: $12000.00 -> $14400.00
+  00:11 - 00:30 | BTCUSDT SHORT | Entry: $89202.00 | TP: $88309.98 | Balance: $14400.00 -> $17280.00
+  00:31 - 00:48 | BTCUSDT SHORT | Entry: $88280.90 | TP: $87398.09 | Balance: $17280.00 -> $20736.00
+  00:53 - 02:04 | ETHUSDT LONG | Entry: $2838.20 | TP: $2866.58 | Balance: $20736.00 -> $24883.20
+  02:04 - 02:38 | ETHUSDT SHORT | Entry: $2867.71 | TP: $2839.03 | Balance: $24883.20 -> $29859.84
+  02:40 - 03:08 | ETHUSDT SHORT | Entry: $2853.44 | TP: $2824.91 | Balance: $29859.84 -> $35831.81
+  03:13 - 04:14 | BNBUSDT SHORT | Entry: $833.24 | TP: $824.91 | Balance: $35831.81 -> $42998.17
+  04:25 - 07:38 | ETHUSDT LONG | Entry: $2807.23 | TP: $2835.30 | Balance: $42998.17 -> $51597.80
+  08:02 - 09:38 | BNBUSDT SHORT | Entry: $832.74 | TP: $824.41 | Balance: $51597.80 -> $61917.36
+  10:59 - 12:34 | BNBUSDT SHORT | Entry: $827.58 | TP: $819.30 | Balance: $61917.36 -> $74300.84
+  12:48 - 13:02 | BNBUSDT LONG | Entry: $815.44 | TP: $823.59 | Balance: $74300.84 -> $89161.00
+  13:03 - 13:35 | ETHUSDT SHORT | Entry: $2835.79 | TP: $2807.43 | Balance: $89161.00 -> $106993.21
+  13:39 - 14:36 | BNBUSDT LONG | Entry: $816.01 | TP: $824.17 | Balance: $106993.21 -> $128391.85
+  14:36 - 15:14 | ETHUSDT SHORT | Entry: $2827.40 | TP: $2799.13 | Balance: $128391.85 -> $154070.22
+  15:14 - 15:25 | ETHUSDT SHORT | Entry: $2799.56 | TP: $2771.56 | Balance: $154070.22 -> $184884.26
+  15:25 - 15:34 | ETHUSDT SHORT | Entry: $2773.96 | TP: $2746.22 | Balance: $184884.26 -> $221861.11
+  15:36 - 15:42 | ETHUSDT SHORT | Entry: $2750.15 | TP: $2722.65 | Balance: $221861.11 -> $266233.33
+  15:42 - 15:52 | BTCUSDT LONG | Entry: $83948.80 | TP: $84788.29 | Balance: $266233.33 -> $319480.00
+  15:52 - 16:09 | ETHUSDT SHORT | Entry: $2753.20 | TP: $2725.67 | Balance: $319480.00 -> $383376.00
+  16:16 - 16:37 | ETHUSDT LONG | Entry: $2720.73 | TP: $2747.94 | Balance: $383376.00 -> $460051.20
+  16:39 - 16:54 | BTCUSDT SHORT | Entry: $85352.70 | TP: $84499.17 | Balance: $460051.20 -> $552061.44
+  16:54 - 18:12 | BTCUSDT LONG | Entry: $84513.40 | TP: $85358.53 | Balance: $552061.44 -> $662473.73
+  18:12 - 18:42 | ETHUSDT SHORT | Entry: $2755.86 | TP: $2728.30 | Balance: $662473.73 -> $794968.47
+  18:42 - 18:57 | ETHUSDT LONG | Entry: $2727.43 | TP: $2754.70 | Balance: $794968.47 -> $953962.17
+  19:22 - 20:05 | ETHUSDT LONG | Entry: $2736.61 | TP: $2763.98 | Balance: $953962.17 -> $1144754.60
+  20:26 - 21:34 | BNBUSDT LONG | Entry: $816.23 | TP: $824.39 | Balance: $1144754.60 -> $1373705.52
+  21:48 - 22:47 | BNBUSDT LONG | Entry: $821.94 | TP: $830.16 | Balance: $1373705.52 -> $1648446.62
